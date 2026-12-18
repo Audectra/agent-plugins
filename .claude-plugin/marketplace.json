@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "audectra",
+  "description": "Audectra's plugins for coding agents.",
+  "owner": {
+    "name": "Audectra",
+    "url": "https://github.com/Audectra"
+  },
+  "plugins": [
+    {
+      "name": "audectra-change",
+      "description": "Takes one engineering change from a sentence to a reviewed branch in one session: shape, plan, build, close.",
+      "source": {
+        "source": "github",
+        "repo": "Audectra/audectra-change"
+      },
+      "homepage": "https://github.com/Audectra/audectra-change"
+    }
+  ]
+}
