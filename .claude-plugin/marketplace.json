@@ -11,8 +11,8 @@
       "name": "audectra-change",
       "description": "Takes one engineering change from a sentence to a reviewed branch in one session: shape, plan, build, close.",
       "source": {
-        "source": "github",
-        "repo": "Audectra/audectra-change"
+        "source": "url",
+        "url": "https://github.com/Audectra/audectra-change.git"
       },
       "homepage": "https://github.com/Audectra/audectra-change"
     }
