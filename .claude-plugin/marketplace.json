@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "audectra-change",
-      "description": "Takes one engineering change from a sentence to a reviewed branch in one session: shape, plan, build, close.",
+      "description": "Takes one engineering change from a sentence to a reviewed branch in one session: a spec you approve, a build sized to the change, and a fresh review.",
       "source": {
         "source": "url",
         "url": "https://github.com/Audectra/audectra-change.git"
